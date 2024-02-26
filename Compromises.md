@@ -32,11 +32,16 @@ In OldSchoolBreeding, we could not manipulate the PC UI to replicate this behavi
 
 ***
 ## Environment Upgrades
-In Pixelmon, you used to be able to upgrade the size of the environment by right-clicking the ranch block with a ranch upgrade. Doing so would open a small UI, asking for a choice between positive X, negative X, positive Z, and negative Z. Clicking on one of these options would expand the environment in the specified direction. After a direction was expanded 3 times, it would no longer appear in the UI. Once expanded to the maximum in all directions, clicking on the ranch block would simply open the parent UI instead.
+In Pixelmon, you used to be able to upgrade the size of the environment by right-clicking the ranch block with a ranch upgrade. Doing so would open a small UI, asking for a choice between positive X, negative X, positive Z, and negative Z. Clicking on one of these options would expand the environment in the specified direction. After a direction was expanded 3 times, it would no longer appear in the UI. Once expanded to the maximum in all directions, clicking on the ranch block would simply open the parent UI instead. Breaking a ranch block would not drop the upgrades used on it.
 
-In OldSchoolBreeding, due to both not being able to access the old UI and finding the old way unintuitive, we opted for a completely different approach. When clicking on the daycare with the configured daycare upgrade, instead of displaying a UI to upgrade the environment size, OldSchoolBreeding goes for a more interactive approach, spawning decorated armor stands into the world faced in the direction that will expand. These armor stand's head item, rotation, and height are configurable. Clicking on an armor stand will expand the environment in that direction. This means no more trying to figure out which direction you're trying to upgrade first! Once a direction is expanded 3 times, the armor stand for that direction will no longer spawn when upgrading. 
+In OldSchoolBreeding, due to both not being able to access the old UI and finding the old way unintuitive, we opted for a completely different approach. When clicking on the daycare with the configured daycare upgrade, instead of displaying a UI to upgrade the environment size, OldSchoolBreeding goes for a more interactive approach, spawning decorated armor stands into the world faced in the direction that will expand. These armor stand's head item, rotation, and height are configurable. Clicking on an armor stand will expand the environment in that direction. This means no more trying to figure out which direction you're trying to upgrade first! Once a direction is expanded 3 times, the armor stand for that direction will no longer spawn when upgrading. If the player interacts with the daycare with a daycare upgrade after it's already been upgraded to the maximum, a configurable message will be sent to the player, and nothing else will happen. While in the upgrade process, if the player exits the environment area, the player will be refunded the upgrade and the process will end. If the player attempts to upgrade a different daycare, the process will be moved over to that daycare at no cost. Whether or not the daycare drops it's upgrades is configurable, default true. Whether or not daycares drop their upgrades while in creative is also configurable.
 
-![image](https://github.com/Neovitalism/OldSchoolBreeding-Wiki/assets/70066544/6c2f11ff-c439-4eb1-b14e-25b8e3dcfadf)
+**Pixelmon 1.12:**  
+<img src='https://github.com/Neovitalism/OldSchoolBreeding-Wiki/assets/70066544/6c2f11ff-c439-4eb1-b14e-25b8e3dcfadf.png' height='300'> 
+
+**OldSchoolBreeding:**  
+<img src='https://github.com/Neovitalism/OldSchoolBreeding-Wiki/assets/70066544/7864208f-be9d-422b-9aee-5a5b59fc8022.png' height='300'> 
+
 
 
 
