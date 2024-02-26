@@ -56,7 +56,7 @@ In Pixelmon, a different color heart would be displayed every few seconds at a r
 | 4 | Yellow |
 | 5 | Red |
 
-In OldSchoolBreeding, we had to compromise due to those particles being added on the client by Pixelmon and Minecraft's heart particle not being able to be colored. Instead, we display a configurable particle every 5 seconds. By default, each stage displays `stage` amount of minecraft's heart particles. Once an egg is created, the parents will stop displaying particles. You can manually trigger these particles by right-clicking the parent.
+In OldSchoolBreeding, we had to compromise due to those particles no longer being in Pixelmon and Minecraft's heart particle not being able to be colored. Instead, we display a configurable particle every 5 seconds. By default, each stage displays `stage` amount of minecraft's heart particles. Once an egg is created, the parents will stop displaying particles. You can manually trigger these particles by right-clicking the parent.
 
 **Pixelmon 1.12:**  
 <img src='https://github.com/Neovitalism/OldSchoolBreeding-Wiki/assets/70066544/686d3b33-fe9a-40ce-8611-980b33821d7f.png' height='300'>
