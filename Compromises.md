@@ -42,6 +42,23 @@ In OldSchoolBreeding, due to both not being able to access the old UI and findin
 **OldSchoolBreeding:**  
 <img src='https://github.com/Neovitalism/OldSchoolBreeding-Wiki/assets/70066544/7864208f-be9d-422b-9aee-5a5b59fc8022.png' height='300'> 
 
+***
+## Stage Particles
+Stage particles are different particles displayed above the parents heads to display the breeding stage the parent is in. There are 6 stages total, including stage 0.
+
+In Pixelmon, a different color heart would be displayed every few seconds at a random interval. The breeding stage the parent was in is what affected the colour of the heart, found in the table below. Once an egg is created, the parents would continue display the last particle colour that they previously displayed.
+| Stage | Colour |
+|-|-|
+| 0 | No Particle. |
+| 1 | Gray |
+| 2 | Purple |
+| 3 | Blue |
+| 4 | Yellow |
+| 5 | Red |
+
+In OldSchoolBreeding, we had to compromise due to those particles being added on the client and Minecraft's heart particle not being able to be colored. Instead, we display a configurable particle. By default, each stage displays `stage` amount of minecraft's heart particles. 
+
+![2024-02-25_20 51 31](https://github.com/Neovitalism/OldSchoolBreeding-Wiki/assets/70066544/686d3b33-fe9a-40ce-8611-980b33821d7f)
 
 
 
