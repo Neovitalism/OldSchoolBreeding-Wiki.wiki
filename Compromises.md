@@ -1,7 +1,8 @@
 # Overview
 Compromises are minor changes to the old breeding system done due to not being able to modify code on the client. All compromises can all be viewed below.
 
-## Displaying the daycares' environment size
+***
+## Displaying the Environment Size
 Back on 1.12, the players needed to look at the ranch block and white squares would appear on top of blocks that the environment covered. This display was created on the client, and has since been removed. 
 
 In OldSchoolBreeding, we had to compromise by using particles. These particles, dubbed smart boundaries, surround the daycare's environment with coloured particles, conforming to blocks on the edge of the boundary. The particle colour by default matches the colour of the daycare. The particle colour is configurable by hex code. Having the owner click on the daycare will display the smart boundary to them for 5 seconds. The smart boundary is permanently visible during the environment upgrade process until it ends, explained [here](#Upgrade-Process).
@@ -29,6 +30,8 @@ In OldSchoolBreeding, we could not manipulate the PC UI to replicate this behavi
 <img src='https://github.com/Neovitalism/OldSchoolBreeding-Wiki/assets/70066544/226fb225-63e0-473e-b975-d68439d0a10c.png' height='300'> 
 <img src='https://github.com/Neovitalism/OldSchoolBreeding-Wiki/assets/70066544/36095b06-afa1-4657-92c1-10606a8245c1.png' height='300'>
 
+***
+## Environment Upgrades
 
 
 
