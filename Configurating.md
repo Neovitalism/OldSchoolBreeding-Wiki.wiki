@@ -10,7 +10,7 @@ The main config contains most config options to alter how OldSchoolBreeding acts
 | `daycare-list-none` | The message sent when the target in `/daycares` has no daycares. This message does not include the header. | "&c{player} has no daycares." |
 | `tick-offline` | Whether or not daycares tick while the player is offline. Setting this to true will mean that eggs can be created while the player is not online. | false |
 | `not-your-daycare-message` | The message sent when a player interacts with a daycare that is not theirs. | "This daycare is not yours!" |
-| `default-max-daycares` | The amount of daycares players can place by default. See the [Commands and Permissions](https://github.com/Neovitalism/OldSchoolBreeding-Wiki/wiki/Commands_And_Permissions) page for setting the amount of daycares via meta permission. | 8 |
+| `default-max-daycares` | The amount of daycares players can place by default. See the [Commands and Permissions](https://github.com/Neovitalism/OldSchoolBreeding-Wiki/wiki/Commands-And-Permissions) page for setting the amount of daycares via meta permission. | 8 |
 | `too-many-daycares-message` | The message sent to the player when they attempt to place a daycare after already hitting their daycare limit. | "You cannot have more than {max-daycares} daycares!" |
 | `disallowed-worlds` | A list of worlds that do not allow the placing of daycares. | - "example_world" |
 | `disallowed-world-message` | The message sent when the player attempts to place a daycare in a disallowed world. | "You cannot place a daycare in this world!" |
