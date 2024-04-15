@@ -17,7 +17,7 @@ The main config contains most config options to alter how OldSchoolBreeding acts
 | `view-particle-colour` | The hex colour of the particles displayed as the smart-boundary. Setting this option to `{daycare-colour}` will make the particle colour match the daycare's colour. | "{daycare-colour}" |
 | `vertical-search-range` | The vertical range that daycares will search for environment blocks in. The environment is loaded by first checking the block at the same Y level as the base of the daycare. If a block is found, we continue looking upwards until we find air or hit `Y + vertical-search-range`; if we find air, we count the last block we found towards the environment. If we instead hit `Y + vertical-search-range` or find air on the same Y level as the base of the daycare, the plugin searches downwards until it finds a block after air or hits `Y - vertical-search-range`. If it only finds blocks or air, nothing is counted towards the environment. If it finds a block followed by air, that block is counted towards the environment. | 3 |
 | `stage-duration` | The amount of ticks in a stage with no modifiers. For example, the default value, 36000, is 30 minutes. | 36000 |
-| `satisfaction-levels` | See [Satisfaction Levels](#Satisfaction_Levels) | See [Satisfaction Levels](#Satisfaction_Levels) |
+| `satisfaction-levels` | See [Satisfaction Levels](#Satisfaction-Levels) | See [Satisfaction Levels](#Satisfaction-Levels) |
 
 ## Satisfaction Levels
 
